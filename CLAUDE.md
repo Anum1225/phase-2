@@ -206,5 +206,27 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 - `history/adr/` — Architecture Decision Records
 - `.specify/` — SpecKit Plus templates and scripts
 
+## Agent Assignments
+
+This project uses specialized agents for different development tasks:
+
+| Domain | Agent | Usage |
+|--------|-------|-------|
+| Authentication | `auth-security-engineer` | Better Auth integration, JWT tokens, signup/signin flows |
+| Frontend | `frontend-nextjs` | Next.js 16+ App Router, React components, Tailwind CSS |
+| Database | `neon-database-architect` | Neon PostgreSQL, SQLModel, schema design, migrations |
+| Backend | `fastapi-backend` | FastAPI endpoints, REST APIs, business logic |
+
+### Technology Stack
+
+| Layer | Technology |
+|-------|------------|
+| Frontend | Next.js 16+ (App Router), Tailwind CSS |
+| Backend | Python FastAPI |
+| ORM | SQLModel |
+| Database | Neon Serverless PostgreSQL |
+| Authentication | Better Auth with JWT |
+| Workflow | Spec-Driven Development (Spec-Kit Plus) |
+
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
